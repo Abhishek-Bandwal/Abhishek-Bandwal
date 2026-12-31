@@ -106,11 +106,12 @@ A frontend web development project demonstrating the fundamentals of responsive 
 
 ---
 
+
 ## Certifications
 
-- IBM Cognos Analytics V11.1.x Reporting Essentials
-- IBM Watson Studio: Clean, Refine & Visualize Data
-- Python for Data Visualization – IBM
+- **IBM Cognos Analytics V11.1.x Reporting Essentials** — IBM
+- **IBM Watson Studio: Clean, Refine & Visualize Data** — IBM
+- **Python for Data Visualization** — IBM
 
 ---
 
@@ -124,3 +125,25 @@ I'm always interested in connecting with professionals, collaborating on analyti
 ---
 
 *Turning data into insights and insights into better business decisions.*
+
+
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Abhishek-Bandwal&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhishek-Bandwal&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Abhishek-Bandwal&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+<p align="center">
+  <i>Turning data into insights and insights into better business decisions.</i>
+</p>
+
