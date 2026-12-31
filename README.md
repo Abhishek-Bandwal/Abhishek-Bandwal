@@ -1,26 +1,39 @@
-# Hi, I'm Abhishek Bandwal 👋
+
+<div align="center">
+
+# Abhishek Bandwal
 
 ### Business & Data Analytics | Business Intelligence | Financial Analytics
 
-I am an MBA graduate specializing in Business Analytics & Operations, with an engineering background in Information Technology.
+**Bridging business understanding and data analytics to drive better decisions.**
 
-I enjoy understanding business problems, exploring data, identifying patterns, and transforming analytical findings into actionable business insights.
+<br/>
 
-My interests lie at the intersection of **Business Analysis, Data Analytics, and Business Intelligence**, where I combine analytical thinking, technical skills, and business understanding to solve real-world problems.
+<a href="https://www.linkedin.com/in/abhishek-bandwal/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/Abhishek-Bandwal">
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+</div>
 
 ---
 
 ## About Me
 
-- MBA Graduate in Business Analytics & Operations.
-- B.Tech graduate in Information Technology.
-- Interested in Business Analysis, Data Analytics, BI and Financial Analytics.
-- Experienced in working with Python, SQL, Power BI and Tableau.
-- Interested in business problem-solving, data-driven decision-making and process improvement.
-- Continuously developing my analytical and technical capabilities through practical projects.
+I am an **MBA graduate in Business Analytics & Operations** with a Bachelor's degree in Information Technology.
+
+My work combines business understanding, analytical thinking, and technical problem-solving. I enjoy translating business questions into structured analytical problems, working with data, identifying patterns, and communicating findings through meaningful visualizations.
+
+**Areas of Interest**
+- Business Analysis & Requirements Understanding
+- Data Analytics & Exploratory Data Analysis
+- Business Intelligence & Dashboard Development
+- Financial Analytics & Performance Analysis
+- Data-Driven Decision Making
 
 ---
-
 
 ## Technical Skills & Tools
 
@@ -42,7 +55,7 @@ My interests lie at the intersection of **Business Analysis, Data Analytics, and
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![IBM Cognos](https://img.shields.io/badge/IBM_Cognos-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 ### Statistical Analysis
 
@@ -51,7 +64,7 @@ My interests lie at the intersection of **Business Analysis, Data Analytics, and
 ![JASP](https://img.shields.io/badge/JASP-2C6EAA?style=for-the-badge)
 ![ARIMA](https://img.shields.io/badge/ARIMA-F28C28?style=for-the-badge)
 
-### Other Tools
+### Development & Productivity Tools
 
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
@@ -60,52 +73,109 @@ My interests lie at the intersection of **Business Analysis, Data Analytics, and
 
 ---
 
-
 ## Featured Projects
 
 ### 1. SBI Financial Performance & Digital Banking Analytics
 
-An independent Business Analytics project examining the financial performance of six Indian banks and RBI digital banking transaction trends using historical data. Focuses on financial KPIs, comparative analysis, and data-driven insights.
+**Financial Analytics | Business Analysis | Power BI**
 
-**Tools & Technologies:**
+An independent Business Analytics portfolio project evaluating the historical financial performance of six Indian banks and examining digital banking transaction trends using publicly available financial and RBI data.
+
+**Project Highlights**
+
+- Comparative financial analysis of six Indian banks: SBI, Axis Bank, Bank of Baroda, HDFC Bank, ICICI Bank, and Punjab National Bank.
+- Financial analysis covering FY 2021–22 to FY 2025–26.
+- Analysis of 23 financial KPIs across 30 bank-year observations.
+- Evaluation of profitability, financial growth, operational performance, credit performance, and asset quality.
+- RBI digital banking analysis covering NEFT, RTGS, Mobile Banking, and Internet Banking.
+- Development of a seven-page Power BI report.
+
+**Business Analysis Approach**
+
+Business Problem Identification → Business Objectives & KPI Definition → Requirements Documentation → Data Acquisition & Preparation → Analysis → Dashboard Development → Testing & Validation → Business Recommendations.
+
+**Tools & Technologies**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
-[View Repository](https://github.com/Abhishek-Bandwal/SBI-Financial-Performance-and-Digital-Banking-Analytics)
+**[View Project Repository](https://github.com/Abhishek-Bandwal/SBI-Financial-Performance-and-Digital-Banking-Analytics)**
 
 ---
 
 ### 2. Customer Shopping Behavior Analysis
 
-An end-to-end data analytics project exploring customer purchasing patterns, customer segmentation, discount usage, and revenue trends to identify actionable business insights.
+**Data Analytics | SQL | Business Intelligence**
 
-**Tools & Technologies:**
+An end-to-end data analytics project exploring customer shopping patterns, product preferences, discount behaviour, subscription trends, and revenue distribution to identify business-relevant insights.
+
+**Project Highlights**
+
+- Analysis of 3,900 purchase records across 18 columns.
+- Data cleaning, preprocessing, and exploratory data analysis using Python.
+- Missing-value treatment and feature engineering using Pandas.
+- PostgreSQL database integration for structured data analysis.
+- Development of 10 business-focused SQL queries.
+- Customer segmentation and purchasing behaviour analysis.
+- Analysis of revenue distribution, discount usage, product ratings, shipping preferences, and subscription behaviour.
+- Interactive Power BI dashboard development.
+
+**SQL Concepts Applied**
+
+GROUP BY · HAVING · Aggregate Functions · CASE Statements · Subqueries · Common Table Expressions (CTEs) · Window Functions · ROW_NUMBER.
+
+**Tools & Technologies**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
-[View Repository](https://github.com/Abhishek-Bandwal/Customer-Shopping-Behavior-Analysis)
+**[View Project Repository](https://github.com/Abhishek-Bandwal/Customer-Shopping-Behavior-Analysis)**
 
 ---
 
-### 3. QTrip – Travel Website
+### 3. QTrip – Travel Exploration Website
 
-A frontend web development project demonstrating the fundamentals of responsive website design and user interface development through a travel exploration platform.
+**Frontend Development | UI Design**
 
-**Tools & Technologies:**
+A travel exploration website built to demonstrate fundamental frontend development skills and the use of responsive web design technologies.
+
+**Project Highlights**
+
+- Multi-page travel exploration interface.
+- Destination browsing and travel discovery pages.
+- Website structure and styling using HTML and CSS.
+- Bootstrap for frontend layout and interface development.
+- Deployed website available for live viewing.
+
+**Tools & Technologies**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
-[View Repository](https://github.com/Abhishek-Bandwal/Qtrip-Project) | [Live Demo](https://qtrip-abhishek-bandwal.netlify.app/)
+**[View Repository](https://github.com/Abhishek-Bandwal/Qtrip-Project)** | **[Visit Live Website](https://qtrip-abhishek-bandwal.netlify.app/)**
 
 ---
 
+## My Analytical Approach
+
+I approach analytical projects by connecting technical analysis with business objectives.
+
+| Stage | Focus |
+|---|---|
+| 01. Understand | Identify the business problem and context |
+| 02. Define | Establish objectives, requirements, and KPIs |
+| 03. Prepare | Collect, clean, validate, and structure data |
+| 04. Analyze | Explore patterns, trends, and relationships |
+| 05. Visualize | Develop dashboards and communicate findings |
+| 06. Recommend | Translate analytical findings into actionable recommendations |
+
+---
 
 ## Certifications
 
@@ -117,13 +187,21 @@ A frontend web development project demonstrating the fundamentals of responsive 
 
 ## Let's Connect
 
-I'm always interested in connecting with professionals, collaborating on analytical projects, and exploring opportunities in Business Analytics, Data Analytics and Business Intelligence.
+I am interested in connecting with professionals, collaborating on analytical projects, and exploring opportunities across Business Analysis, Data Analytics, Business Intelligence, and Financial Analytics.
 
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/abhishek-bandwal/)
-- **GitHub:** [Abhishek-Bandwal](https://github.com/Abhishek-Bandwal)
+<p align="left">
+  <a href="https://www.linkedin.com/in/abhishek-bandwal/">
+    <img src="https://img.shields.io/badge/LinkedIn-Abhishek_Bandwal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/Abhishek-Bandwal">
+    <img src="https://img.shields.io/badge/GitHub-Abhishek--Bandwal-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
 ---
 
-*Turning data into insights and insights into better business decisions.*
+<div align="center">
 
+*Turning business questions into data-driven insights.*
 
+</div>
