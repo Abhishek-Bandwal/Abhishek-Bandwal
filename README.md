@@ -60,31 +60,49 @@ My interests lie at the intersection of **Business Analysis, Data Analytics, and
 
 ---
 
+
 ## Featured Projects
 
 ### 1. SBI Financial Performance & Digital Banking Analytics
 
-An independent financial analytics project examining the financial performance of Indian banks and digital banking trends using historical data.
+An independent Business Analytics project examining the financial performance of six Indian banks and RBI digital banking transaction trends using historical data. Focuses on financial KPIs, comparative analysis, and data-driven insights.
 
-**Tools:** Python · SQL · Excel · Power BI
+**Tools & Technologies:**
 
-[View Project](https://github.com/Abhishek-Bandwal/SBI-Financial-Performance-and-Digital-Banking-Analytics)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+
+[View Repository](https://github.com/Abhishek-Bandwal/SBI-Financial-Performance-and-Digital-Banking-Analytics)
+
+---
 
 ### 2. Customer Shopping Behavior Analysis
 
-An end-to-end analytics project exploring customer purchasing patterns, segmentation, discount usage and revenue trends.
+An end-to-end data analytics project exploring customer purchasing patterns, customer segmentation, discount usage, and revenue trends to identify actionable business insights.
 
-**Tools:** Python · PostgreSQL · SQL · Power BI
+**Tools & Technologies:**
 
-[View Project](https://github.com/Abhishek-Bandwal/Customer-Shopping-Behavior-Analysis)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+
+[View Repository](https://github.com/Abhishek-Bandwal/Customer-Shopping-Behavior-Analysis)
+
+---
 
 ### 3. QTrip – Travel Website
 
-A frontend development project demonstrating fundamental web development and responsive UI design skills.
+A frontend web development project demonstrating the fundamentals of responsive website design and user interface development through a travel exploration platform.
 
-**Tools:** HTML · CSS · Bootstrap
+**Tools & Technologies:**
 
-[Live Website](https://qtrip-abhishek-bandwal.netlify.app/) | [View Repository](https://github.com/Abhishek-Bandwal/Qtrip-Project)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+
+[View Repository](https://github.com/Abhishek-Bandwal/Qtrip-Project) | [Live Demo](https://qtrip-abhishek-bandwal.netlify.app/)
 
 ---
 
